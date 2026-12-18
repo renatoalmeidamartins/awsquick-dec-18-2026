@@ -39,5 +39,7 @@
     - [Google MCP servers](https://github.com/google/mcp)
 - [Agent skills specification](https://agentskills.io/home)
 - [Standard agent specification](https://standardagentspec.org/#core-definitions)
-
+- Admin configurations that might be needed for your full set up:
+    - [Configuring connection to agent registry](https://docs.aws.amazon.com/quick/latest/userguide/configuring-access-to-aws-agent-registry.html), so the list of approved MCP servers is available, for example, in automations
+    - [Defining approval workflows](https://docs.aws.amazon.com/quick/latest/userguide/managing-approval-workflows.html)
 
