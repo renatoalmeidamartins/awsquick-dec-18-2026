@@ -34,4 +34,10 @@
     - [The Visual Display of Quantitative Information, 2nd Ed.](https://www.amazon.com/Visual-Display-Quantitative-Information/dp/0961392142)
     - [Beautiful evidence](https://www.amazon.com/Beautiful-Evidence-Edward-R-Tufte/dp/0961392177/)
     - [Visual Explanations: Images and Quantities, Evidence and Narrative](https://www.amazon.com/Visual-Explanations-Quantities-Evidence-Narrative/dp/0961392126)
+- Connectors
+    - [AWS Open Source MCP Servers](https://awslabs.github.io/mcp/)
+    - [Google MCP servers](https://github.com/google/mcp)
+- [Agent skills specification](https://agentskills.io/home)
+- [Standard agent specification](https://standardagentspec.org/#core-definitions)
+
 
